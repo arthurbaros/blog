@@ -1,0 +1,17 @@
+# Plateformes : une liste fermée par type, <type>: { <slug>: <libellé> } (SPEC §4.6)
+film:
+  cinema: Cinéma
+  netflix: Netflix
+serie:
+  netflix: Netflix
+livre:
+  papier: Papier
+  liseuse: Liseuse
+bd:
+  papier: Papier
+manga:
+  papier: Papier
+jeu:
+  ps5: PS5
+  switch: Switch
+  pc: PC

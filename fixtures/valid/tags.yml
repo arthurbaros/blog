@@ -1,0 +1,9 @@
+animation:
+  label: Animation
+science-fiction:
+  label: Science-fiction
+  description: Futurs, espace et machines.
+policier:
+  label: Policier
+fantasy:
+  label: Fantasy

@@ -1,0 +1,16 @@
+film:
+  cinema: Cinéma
+  netflix: Netflix
+serie:
+  netflix: Netflix
+livre:
+  papier: Papier
+  liseuse: Liseuse
+bd:
+  papier: Papier
+manga:
+  papier: Papier
+jeu:
+  ps5: PS5
+  switch: Switch
+  pc: PC
