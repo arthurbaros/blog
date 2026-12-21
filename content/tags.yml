@@ -1,0 +1,6 @@
+# Tags : <slug>: { label, description? } (SPEC §4.6)
+animation:
+  label: Animation
+science-fiction:
+  label: Science-fiction
+  description: facultatif
